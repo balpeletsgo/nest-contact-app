@@ -12,8 +12,8 @@ import {
   Query,
   Request,
 } from '@nestjs/common';
-import { CreateContactRequestDTO } from 'src/dto/contact.dto';
-import { UserRequest } from 'src/dto/user.dto';
+import type { CreateContactRequestDTO } from 'src/dto/contact.dto';
+import type { UserRequest } from 'src/dto/user.dto';
 import { ContactResponse } from 'src/response/contact.response';
 import { WebResponse } from 'src/response/web.response';
 import { ContactService } from './contact.service';

@@ -7,7 +7,7 @@ import {
   Patch,
   Request,
 } from '@nestjs/common';
-import { UpdateProfileRequestDTO, UserRequest } from 'src/dto/user.dto';
+import type { UpdateProfileRequestDTO, UserRequest } from 'src/dto/user.dto';
 import { UserResponse } from 'src/response/user.response';
 import { WebResponse } from 'src/response/web.response';
 import { UserService } from 'src/user/user.service';
